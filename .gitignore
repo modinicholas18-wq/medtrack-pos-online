@@ -30,3 +30,5 @@ dist/
 pharmacy.db
 .env
 .DS_Store
+.codex
+assets/invoice.csv
